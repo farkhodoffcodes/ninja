@@ -1,0 +1,5 @@
+{
+  "name": "React Ninja Slicer",
+  "description": "A high-performance, canvas-based fruit slicing game featuring physics, combos, particle effects, and procedural audio. Slice fruits, avoid bombs, and achieve high scores.",
+  "requestFramePermissions": []
+}
